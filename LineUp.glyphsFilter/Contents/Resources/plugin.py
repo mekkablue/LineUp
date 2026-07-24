@@ -13,8 +13,8 @@
 
 from __future__ import division, print_function, unicode_literals
 import objc, math
-from GlyphsApp import *
-from GlyphsApp.plugins import *
+from GlyphsApp import Glyphs, GSNode, GSAnchor
+from GlyphsApp.plugins import FilterWithoutDialog
 from AppKit import NSAffineTransform, NSAffineTransformStruct
 
 def transform(shiftX=0.0, shiftY=0.0, rotate=0.0, skew=0.0, scale=1.0):
